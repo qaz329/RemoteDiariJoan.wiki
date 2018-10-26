@@ -4,7 +4,7 @@
 1. Creo un directori de treball anomenat /DiariVostreNom/ en el directori de l'usuari.
 
 ![](imatgesDocument/Selección_001.png)
-![](https://cde.peru.com//ima/0/0/7/3/0/730616/611x458/chiste.jpg)
+
 2. Inicialitzar el repositori buit.
 
 ![](imatgesDocument/Selección_002.png)
