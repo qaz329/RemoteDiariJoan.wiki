@@ -3,7 +3,7 @@
 
 1. Creo un directori de treball anomenat /DiariVostreNom/ en el directori de l'usuari.
 
-![](imatgesDocument/Selección_001.png)
+![](https://github.com/qaz329/RemoteDiariJoan/blob/master/imatgesDocument/Selecci%C3%B3n_001.png)
 
 2. Inicialitzar el repositori buit.
 
